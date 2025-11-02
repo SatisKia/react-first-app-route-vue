@@ -1,1 +1,1 @@
-# react-first-app-route-vue
+# react-first-app-routeのVue.jsへの移植です。
